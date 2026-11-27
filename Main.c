@@ -1,3 +1,7 @@
 int main(){
-    printf("ola mundo");
+    int idade = 67;
+    if(idade == 67){
+        prinf("meme");
+    }
+    return 0;
 }
