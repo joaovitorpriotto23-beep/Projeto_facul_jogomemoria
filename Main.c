@@ -3,5 +3,8 @@ int main(){
     if(idade == 67){
         prinf("meme");
     }
+    else{
+        printf("nada haver");
+        }
     return 0;
 }
