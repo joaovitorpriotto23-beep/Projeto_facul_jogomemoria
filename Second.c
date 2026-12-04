@@ -1,3 +1,7 @@
+#include<stdio.h>
+
 int Second(){
-    //esse e o segundo arquivo de teste
+    Main valorMenu = valorMenu Main(JogoMemory);
+
+    printf("valor que está chamando pelo object \n", valorMenu())
 }
