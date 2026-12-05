@@ -1,7 +1,7 @@
 #include<stdio.h>
 
 int Second(){
-    Main valorMenu = valorMenu Main(JogoMemory);
+    Cartas = cartas.i
 
     printf("valor que está chamando pelo object \n", valorMenu())
 }
