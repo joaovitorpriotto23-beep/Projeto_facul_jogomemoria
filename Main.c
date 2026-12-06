@@ -1,6 +1,7 @@
 #include<stdio.h>
 #include<stdlib.h>
-
+#include "interface/interface.h"
+#include "software/software.h"
 //o jogo deve possuir struct e alocação de memoria e ponteiros e dinamico e normal
 
 
