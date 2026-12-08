@@ -1,5 +1,5 @@
-#ifndef INTERFACE_H
-#define INTERFACE_H
+#ifndef JOGO_INTERFACE_H
+#define JOGO_INTERFACE_H
 
 Botao botao_novo_jogo();
 Botao botao_continuar();
