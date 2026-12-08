@@ -1,6 +1,6 @@
 #include<stdio.h>
 #include<stdbool.h>
-#include "sofware.h"
+
 
 typedef struct{
     int valor_cartas[19] = [1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9];

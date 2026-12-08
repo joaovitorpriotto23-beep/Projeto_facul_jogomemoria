@@ -27,7 +27,7 @@
 #include <allegro5/allegro_ttf.h>
 #include <allegro5/allegro_image.h>
 #include <allegro5/allegro_primitives.h>
-#include "jogo_interface.h"
+
 /* ------------------------------------------------------------------ */
 /* Configuracoes gerais                                                */
 /* ------------------------------------------------------------------ */
